@@ -6,13 +6,16 @@
 
 ### About the project
 
-TAYAR is an Egyptian-themed delivery simulation developed for the **Artificial Intelligence course at Benha National University (BNU), academic year 2026/2027**. Players take on the role of a motorcycle delivery rider navigating Egyptian neighborhoods, managing delivery times, fuel expenses, and earnings.
+TAYAR is an Egyptian-themed delivery simulation developed for the **Artificial Intelligence course at Benha National University (BNU), academic year 2026/2027**.
+under supervision of **ENG MARIAM MOHAMED & ENG HAGAR ABD-ELAHEM**
+Players take on the role of a motorcycle delivery rider navigating Egyptian neighborhoods, managing delivery times, fuel expenses, and earnings.
 
 The main academic objective is to implement and compare **Uniform-Cost Search (UCS), Greedy Best-First Search, and A\* Search** on the same delivery route optimization problem. The project combines a playable game, an interactive AI comparison lab, and a Python search engine written in a style similar to the course's practical sessions.
 
 ### نبذة عن المشروع
 
-طيّار لعبة توصيل بطابع مصري، عملناها لمادة **الذكاء الاصطناعي (AI) في جامعة بنها الأهلية**. بتلعب بشخصية عريس الجنة، مندوب توصيل بيبدأ ورديته من بنها، وبيحاول يوصل الأوردرات ويوازن بين الوقت والمصاريف والمكسب. الهدف الأساسي إننا نطبق **UCS وGreedy Best-First وA\*** على نفس المشكلة ونقارن نتائجهم بطريقة عملية، من خلال لعبة ومعمل خوارزميات تفاعلي.
+طيّار لعبة توصيل بطابع مصري، عملناها لمادة **الذكاء الاصطناعي (AI) في جامعة بنها الأهلية**. تحت اشراف :  م/مريم محمد و م/هاجر عبدالحليم
+بتلعب بشخصية عريس الجنة، مندوب توصيل بيبدأ ورديته من بنها، وبيحاول يوصل الأوردرات ويوازن بين الوقت والمصاريف والمكسب. الهدف الأساسي إننا نطبق **UCS وGreedy Best-First وA\*** على نفس المشكلة ونقارن نتائجهم بطريقة عملية، من خلال لعبة ومعمل خوارزميات تفاعلي.
 
 > Python 3.10+ · HTML · CSS · JavaScript · Canvas · No external dependencies
 
