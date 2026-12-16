@@ -1,0 +1,6 @@
+﻿algorithm,objective,minutes,net,score,on_time,expanded,generated,peak_frontier,runtime_ms,route
+ucs,balanced,425,430,615,3,74,146,54,1.388,Benha > Obour > Giza > Talbiya > Hosary > Heliopolis > Tanta
+greedy,balanced,460,398,682,2,6,16,10,0.334,Benha > Obour > Tanta > Hosary > Heliopolis > Giza > Talbiya
+astar,balanced,425,430,615,3,26,67,41,1.228,Benha > Giza > Talbiya > Hosary > Heliopolis > Obour > Tanta
+astar,time,405,409,616,2,17,48,31,0.74,Benha > Obour > Tanta > Hosary > Talbiya > Giza > Heliopolis
+astar,profit,450,450,620,3,12,32,20,0.64,Benha > Giza > Talbiya > Hosary > Tanta > Obour > Heliopolis

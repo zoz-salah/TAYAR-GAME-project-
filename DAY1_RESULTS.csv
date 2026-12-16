@@ -1,0 +1,6 @@
+﻿algorithm,objective,minutes,net,score,on_time,expanded,generated,peak_frontier,runtime_ms,route
+ucs,balanced,730,2034,956,18,2636,5014,1421,1624.811,Benha > Giza > Warrak > Shubra > Qalyub > Tanta > Quesna > Toukh > Obour > Ain Shams > Heliopolis > Nasr City > Maadi > Mounib > Talbiya > Haram > Hosary > October > Zayed > Faisal > Dokki
+greedy,balanced,910,1868,1302,14,25,73,48,6.038,Benha > Obour > Warrak > Shubra > Qalyub > Tanta > Quesna > Toukh > Talbiya > Nasr City > Giza > Maadi > Mounib > Ain Shams > Heliopolis > Haram > October > Hosary > Zayed > Faisal > Dokki
+astar,balanced,730,2034,956,18,570,1357,605,335.339,Benha > Giza > Warrak > Shubra > Qalyub > Tanta > Quesna > Toukh > Obour > Ain Shams > Heliopolis > Nasr City > Maadi > Mounib > Talbiya > Haram > Hosary > October > Zayed > Faisal > Dokki
+astar,time,715,1972,1003,16,651,1483,598,406.312,Benha > Obour > Warrak > Shubra > Qalyub > Tanta > Quesna > Toukh > Ain Shams > Nasr City > Heliopolis > Maadi > Mounib > Talbiya > Faisal > Haram > Hosary > October > Zayed > Dokki > Giza
+astar,profit,795,2051,1004,18,223,570,313,85.023,Benha > Obour > Warrak > Giza > Talbiya > Shubra > Qalyub > Toukh > Quesna > Tanta > Nasr City > Heliopolis > Ain Shams > Maadi > Mounib > Haram > Hosary > October > Zayed > Faisal > Dokki
