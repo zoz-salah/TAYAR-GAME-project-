@@ -1,4 +1,4 @@
-# TAYAR V3 | طيّار — Final Edition
+# TAYAR 🛵 | طيّار — Final Edition
 مشروع AI تعليمي مستقل: Python 3.10+ وواجهة HTML/CSS/JS، بدون مكتبات خارجية أو إنترنت.
 
 ## التشغيل
