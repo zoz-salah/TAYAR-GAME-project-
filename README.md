@@ -24,11 +24,10 @@ The main academic objective is to implement and compare **Uniform-Cost Search (U
 | No. | Team member |
 |:---:|---|
 | 1 | Ziad Salah |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
+| 2 | ZIAD MOHAMED |
+| 3 | HASSAN TAREK |
+| 4 | AHMED MORAD |
+| 5 | MOHAMED WALEED |
 
 ---
 
